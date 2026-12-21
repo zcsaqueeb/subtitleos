@@ -1,0 +1,20 @@
+# SubtitleOS
+
+> Fast, private translation, transcription and AI dubbing with multiple providers — bring your own API keys or use built-in options.
+
+## Pages
+
+- [Home](/): Product overview and getting started.
+- [Features](/features): Translation, transcription and dubbing capabilities.
+- [Docs](/docs): Developer and user documentation.
+- [About](/about): About the project.
+
+## Studio tools
+
+- [Subtitle Translator](/app): Translate subtitle files with multiple providers.
+- [Batch ZIP Translator](/batch): Translate archives of subtitle files.
+- [Transcribe](/transcribe): Speech-to-text with configurable providers.
+- [Movie Dubbing](/dub/movie): Record your own voice over a video with live preview and lip-sync.
+- [Multi-Character Studio](/dub/projects): Detect characters, assign voices and render full character dubs.
+- [Voice Dubbing](/dub): One-shot transcribe → translate → re-voice pipeline.
+- [Video Editor](/editor), [Burn Subtitles](/burn), [Summaries](/summarize): Media utilities.
